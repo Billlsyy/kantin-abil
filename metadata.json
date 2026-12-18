@@ -1,0 +1,6 @@
+{
+  "name": "Kantin Abil",
+  "description": "Aplikasi web kantin kampus untuk memesan makanan dan minuman, melacak status pesanan, mengelola menu dan antrean, serta mengunduh paket kode sumber PHP, HTML, CSS, dan JS.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
