@@ -6,7 +6,6 @@ import { Header } from './components/Header';
 import { HomeView } from './components/HomeView';
 import { MenuDetailModal } from './components/MenuDetailModal';
 import { OrdersView } from './components/OrdersView';
-import { PhpExportView } from './components/PhpExportView';
 import { Toast } from './components/Toast';
 import { ORDER_STATUS_META } from './data/seedData';
 import { useCanteenStore } from './hooks/useCanteenStore';
@@ -196,8 +195,6 @@ export default function App() {
             onResetDefaults={handleResetDefaults}
           />
         )}
-
-        {activePage === 'php' && <PhpExportView onNotify={notify} />}
       </main>
 
       <Footer onNavigate={handleNavigate} />

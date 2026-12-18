@@ -1,6 +1,6 @@
 export type Category = 'Makanan Berat' | 'Mie & Kuah' | 'Minuman' | 'Cemilan';
 
-export type ActivePage = 'menu' | 'pesanan' | 'kelola' | 'php';
+export type ActivePage = 'menu' | 'pesanan' | 'kelola';
 
 export type OrderStatus = 'menunggu' | 'disiapkan' | 'siap' | 'selesai' | 'dibatalkan';
 

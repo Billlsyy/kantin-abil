@@ -14,7 +14,6 @@ const NAV_ITEMS: Array<{ label: string; page: ActivePage; sectionId?: string }> 
   { label: 'Stan', page: 'menu', sectionId: 'stan' },
   { label: 'Lacak Pesanan', page: 'pesanan' },
   { label: 'Kelola', page: 'kelola' },
-  { label: 'Kode PHP', page: 'php' },
 ];
 
 export function Header({ activePage, cartCount, onNavigate, onOpenCart }: HeaderProps) {

@@ -45,13 +45,6 @@ export function Footer({ onNavigate }: FooterProps) {
             >
               Kelola Kantin
             </button>
-            <button
-              type="button"
-              onClick={() => onNavigate('php')}
-              className="text-[#14532D] font-medium hover:underline underline-offset-4"
-            >
-              Unduh Kode PHP
-            </button>
           </div>
         </div>
 
